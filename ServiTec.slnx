@@ -1,0 +1,10 @@
+<Solution>
+  <Folder Name="/src/" />
+  <Folder Name="/src/ServiTec.Api/">
+    <Project Path="src/ServiTec.Api/ServiTec.csproj" />
+  </Folder>
+  <Folder Name="/tests/">
+    <Project Path="tests/ServiTec.IntegrationTests/ServiTec.IntegrationTests.csproj" />
+    <Project Path="tests/ServiTec.UnitTests/ServiTec.UnitTests.csproj" />
+  </Folder>
+</Solution>

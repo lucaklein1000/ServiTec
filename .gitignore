@@ -1,10 +1,37 @@
+# --- .NET / Visual Studio ---
 .vs/
 [Bb]in/
 [Oo]bj/
 *.user
-
-node_modules/
-dist/
-.angular/
-npm-debug.log*
+*.suo
+*.userosscache
+*.sln.docstates
+[Ll]og/
+[Ll]ogs/
 *.log
+*.pubxml.user
+
+# --- Android / Kotlin / Gradle ---
+.gradle/
+build/
+**/build/
+local.properties
+.idea/
+*.iml
+.kotlin/
+captures/
+*.apk
+*.aab
+
+# --- VS Code / SO ---
+.vscode/*
+!.vscode/extensions.json
+.DS_Store
+Thumbs.db
+
+# --- Secretos y entorno local ---
+appsettings.Local.json
+.env
+*.pfx
+*.jks
+*.keystore
